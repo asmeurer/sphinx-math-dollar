@@ -2,6 +2,21 @@
  Changelog
 ===========
 
+1.3 (2025-09-30)
+================
+
+- Fix crash when encountering unknown node types. The extension now skips
+  unknown nodes with a warning instead of crashing (@MarelliF).
+- Return metadata in setup to improve compatibility with parallel processing
+  (@dabacon).
+- Add pyproject.toml for modern Python packaging.
+- Migrate CI from Travis CI to GitHub Actions.
+- Update supported Python versions (drop 3.6, 3.7; add 3.11, 3.12, pypy-3.9,
+  pypy-3.10).
+- Add dependabot for automated dependency updates.
+- Add automatic package publishing workflow.
+- Update README with better examples and workarounds for known issues.
+
 1.2.1 (2022-04-25)
 ==================
 
